@@ -9,22 +9,21 @@ This wiki includes a comprehensive guide for using pjsekai-overlay and AviUtl.
 - Troubleshooting: Fixing issues when encountering them
 
 ## Terms of Use
-In the description of your video, please copy the text here:
+**(REQUIRED)** In the description of your video, please copy the text here:
 
 **EN**
 ```
 PJSekai-style video creation tool:
-- Forked ver. by TootieJin ( https://tootiejin.com )
    https://github.com/TootieJin/pjsekai-overlay-APPEND
-- Original by 名無し｡ ( https://sevenc7c.com ) 
-   https://github.com/sevenc-nanashi/pjsekai-overlay
+   - Forked ver. by TootieJin (https://tootiejin.com) & ぴぃまん (https://pim4n-net.com)
+   - Original by 名無し｡ (https://sevenc7c.com) 
 ```
 
 **JP**
 ```
 プロセカ風動画作成補助ツール：
-- TootieJin ( https://tootiejin.com ) フォーク版
    https://github.com/TootieJin/pjsekai-overlay-APPEND
-- 名無し｡ ( https://sevenc7c.com ) オリジナル版
-   https://github.com/sevenc-nanashi/pjsekai-overlay
+   - フォーク：TootieJin様(https://tootiejin.com) & ぴぃまん様(https://pim4n-net.com)
+   - 作成：名無し｡（https://sevenc7c.com）
+```
 ```
