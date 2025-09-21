@@ -6,9 +6,11 @@ Make sure to have the following before following this guide.
 - A 1080p mp4 recording of a Chart Cyanvas/Potato Leaves chart with Hide UI enabled
    1. [Make your chart first.](https://cc.sevenc7c.com)
    2. Go to [Sonolus](https://sonolus.com/) to find your chart.
-   3. Screen record the video with **BLACK background, Lane set to 0 and「Hide UI」turned on**
+   3. Screen record the video with **BLACK Background**, **「Stage」OFF** and **「Hide UI」ON**
    4. Transfer the video file to your computer.
       - Download the [ffmpeg](https://www.ffmpeg.org/) encoder if you haven't.
+   5. Once done, refer to the usage guide below.
+
 - Basic knowledge of video editors (not necessarily AviUtl)
 - Reading comprehension
 - Common sense
