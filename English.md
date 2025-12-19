@@ -1,4 +1,4 @@
-## Video Guide
+# Video Guide
 
 You'll need **a clean recording that has BLACK background & ALL UI hidden (including lanes)** like in the screenshot below:
 
@@ -19,7 +19,7 @@ Follow the steps below:
    - Alternatively, you can use your video editor to do this step.
 5. Once done, refer to the usage guide below.
 
-## Usage Guide
+# Usage Guide
 0. [Install AviUtl](#requirements)
 1. Download the latest version of pjsekai-overlay-APPEND [here](https://github.com/TootieJin/pjsekai-overlay-APPEND/releases/latest/).
    - **(optional)** You can download `extra-assets.zip` for use of non-essential assets.
@@ -64,18 +64,18 @@ Follow the steps below:
    - **AviUtl:** `File > Export with Plugin > かんたんMP4出力` or `File > Export with Plugin > Adv. x264/x265 Export(GUI) Ex`
    - **AviUtl ExEdit2:** `File > Export > MP4 Exporter (by えすご/Esugo)`
 
-## Common Problems
-### Changing system locale
+# Common Problems
+## Changing system locale
 Change your system locale to `Japanese (Japan)`: `Settings > Time & Language > Language > Administrative language settings > "Administrative" tab > Change system locale...`
 
 <img width=40% height=40% alt="image" src="https://github.com/user-attachments/assets/0b5b680a-56cf-4cdb-8bb9-f10a50d7c07a" />
 
-### The animation slowing down when importing
+## The animation slowing down when importing
 Go to `File > New Project` and set frame rate to 60. The change will be reflected in future imports.
 
 <img width="418" height="178" alt="image" src="https://github.com/user-attachments/assets/6bff30c3-fb67-4169-931f-b3df7c7d65f6" />
 
-### The UI doesn't show anything / PED file unable to be opened
+## The UI doesn't show anything / PED file unable to be opened
 You likely haven't selected a **`data.ped` file.** 
 - **AviUtl:** Locate your `data.ped` in the `pjsekai-overlay-APPEND\dist\[Chart ID]` directory & copy the path to the `Root@pjsekai-overlay-en > Setting > PED File Path`. **(Make sure to replace `\ (¥)` with either `\\ (¥¥)` or `/`).**
 
@@ -85,8 +85,8 @@ You likely haven't selected a **`data.ped` file.**
 
 <img width="271" height="94" alt="image" src="https://github.com/user-attachments/assets/a08f3a04-4ac1-41d1-a850-7d08250366d4" />
 
-### The intro doesn't load all objects
+## The intro doesn't load all objects
 AviUtl for whatever reason stops loading when importing for the first time. If that is the case, **you may have to import it again.**
 
-### Still have questions or encountering problems?
+## Still have questions or encountering problems?
 **[Make a discussion thread.](https://github.com/TootieJin/pjsekai-overlay-APPEND/discussions)**
