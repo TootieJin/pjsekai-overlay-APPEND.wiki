@@ -90,3 +90,68 @@ AviUtl for whatever reason stops loading when importing for the first time. If t
 
 ### Still have questions or encountering problems?
 **[Make a discussion thread.](https://github.com/TootieJin/pjsekai-overlay-APPEND/discussions)**
+
+# UI Customization Specifications
+> [!TIP]
+> You can change default values in `default.ini`, **reducing the need to change values in AviUtl.**
+> 
+> <img width=70% height=70% alt="image" src="https://github.com/user-attachments/assets/bd2151ad-2045-46ef-96c2-cbbb426a68d9" />
+
+### Root@pjsekai-overlay-en
+<img width="383" height="79" alt="image" src="https://github.com/user-attachments/assets/76da6c77-f6a7-4480-b279-b5d53f3e583f" />
+
+| **Name**      	| Description                                                                                                	| Default 	|        Range       	|
+|---------------	|------------------------------------------------------------------------------------------------------------	|:-------:	|:------------------:	|
+| **Offset**<br>`offset`    	| Number of frames to shift events<br>- Increase to shift timing later<br>- Decrease to shift timing earlier 	|  216.00  	| -99999.99 ~ 99999.99 	|
+| **Cache**<br>`cache`     	| When cache is set to 0, any change in the `data.ped` is applied immediately<br>(`0` - OFF, `1` - ON)                               	|    1    	|        0 or 1       	|
+| **Font type**<br>`font_type` 	| Set font type configuration for the watermark & detailed stats text<br>(`0` - Meiryo/Yu Gothic UI, `1` - FOT-RodinNTLG EB)                 	|    0    	|        0 or 1       	|
+| **Text Language**<br>`text_lang` 	| Set text language configuration for the error & detailed stats text<br>(`0` - 日本語, `1` - English)                 	|    0    	|        0 or 1       	|
+| **Watermark**<br>`watermark` 	| Enable watermark text at the bottom-left corner                                                            	|   1 (ON)  	|          0 or 1         	|
+| **Detailed Stats**<br>`detail_stat` 	| <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/9e916e51-d888-497e-b649-b6e9b4a3b760" /><br>View detailed statistics (useful for measuring & analysing). _This text will not be shown when exporting_                 	|    0 (OFF)    	|        0 or 1       	|
+
+### Life@pjsekai-overlay-en
+<img width="125" height="125" alt="LifeUP" src="https://github.com/user-attachments/assets/6f7a7db8-50bb-43cf-9463-5f46325c862e" /> <img width=30% height=30% alt="life-v1" src="https://github.com/user-attachments/assets/b467f932-fa04-4afa-bbf2-9aed811b0855" /> <img width=30% height=30% alt="life" src="https://github.com/user-attachments/assets/7aab3534-66cf-4dad-936e-3d423ecce615" />
+
+| **Name** 	| Description                                                                         	| Default 	|   Range  	|
+|----------	|-------------------------------------------------------------------------------------	|:-------:	|:--------:	|
+| **LIFE**<br>`life` 	| LIFE value (self-explanatory)<br>- When value changes, the LIFE bar changes as well 	|   1000  	| 0 ~ 9999 (Integer) 	|
+| **Skill Effect**<br>`life_skill` 	| Toggle skill glow effect 	|  0 (OFF)  	|    0 or 1   	|
+| **Overflow LIFE Bar**<br>`overflow` 	| <img width=70% height=70% alt="life_overflow-v1" src="https://github.com/user-attachments/assets/2fd69cf1-a767-47e7-adc3-14ecd2d56ce6" /><br><img width=70% height=70% alt="life_overflow" src="https://github.com/user-attachments/assets/bbe6ea47-b8e8-498f-8e30-187ca8971c64" /> 	|  0 (OFF)  	|    0 or 1   	|
+| **Leading Zero**<br>`lead_zero` 	| Append the "0" digits for LIFE value below 1000 	|  0 (OFF)  	|    0 or 1   	|
+
+### Score@pjsekai-overlay-en
+<img width="125" height="125" alt="ScoreUP" src="https://github.com/user-attachments/assets/a5a8b0f0-035c-4951-8ae3-d2038945d86c" /> <img width=50% height=50% alt="bg" src="https://github.com/user-attachments/assets/3db93b3e-2280-46e1-a08f-00e50a5e5e8c" />
+
+| **Name**             	| Description                                    	| Default 	|  Range 	|
+|----------------------	|------------------------------------------------	|:-------:	|:------:	|
+| **Min Digit**<br>`min_digit`        	| Render the minimum amount of digits in score   	|    8    	| 1 ~ 99 (Integer)	|
+| **Skill Effect**<br>`score_skill`        	| Toggle skill glow effect<br>`0`: OFF<br>`1`: AUTO **(Beta)** - For each skill event, show skill glow effect for 5 seconds<br>`2`: ON   	|    1  	| 0 ~ 2 (Integer)	|
+| **Animation Speed**<br>`score_speed`   | Adjust animation speed                       	   |   1.00     |    >= 0 	   |
+| **Animated Scoring**<br>`anim_score` 	| Increase incrementally rather than all at once 	|  0 (OFF)  	|    0 or 1   	|
+| **WDS animation**<br>`wds_anim` 	| Toggle World Dai Star's added score animation 	|  0 (OFF)  	|    0 or 1   	|
+
+> [!TIP]
+> Adding skill events in the chart from server are not yet supported, but **you can add skill events to use the AUTO Skill Effect.** Go to your `data.ped` file and for each skill event you want to add, add the line `s|[timeframe (seconds)]`. You can add this as many as you want.
+> - **Example:**
+> 
+> <img width=50% height=50% alt="image" src="https://github.com/user-attachments/assets/44bb1ec6-5d42-467c-af1b-53b583d8ad44" />
+
+
+### Combo@pjsekai-overlay-en
+<img width="148" height="49" alt="pt" src="https://github.com/user-attachments/assets/9db50558-cf81-4ed8-a2bd-1d4bbd22e156" /> <img width="145" height="45" alt="nt" src="https://github.com/user-attachments/assets/3ca0f65e-8ce6-40c9-8ff4-53a8ee9d2f81" />
+
+| **Name**                          	| Description                            	  | Default | Range 	|
+|-----------------------------------	|----------------------------------------	  |:-------:|:-----:	|
+| **AP Combo**<br>`ap`                      	| Toggle AP Combo status                 	  |    1   	| 0 or 1 	|
+| **Combo Tag**<br>`tag`                     	| Toggle rendering combo tag             	  |    1   	| 0 or 1 	|
+| **Show the last X digit(s)**<br>`last_digit`        	| `4`: 12345 -> /2345<br>`2`: 12345 -> ///45 |    4   	|   >= 0 (Integer)   	|
+| **Animation Speed**<br>`combo_speed`   | Adjust animation speed                  |   1.00     |    >= 0 	   |
+| **n00 Combo Burst**<br>`combo_burst`        	| Toggle World Dai Star's combo burst effect |    0 (OFF)   	|   0 or 1   	|
+
+### Judgement@pjsekai-overlay-en
+<img width="125" height="125" alt="SkillUP" src="https://github.com/user-attachments/assets/e29f426d-71ae-4de5-912a-a5c7375f538d" />
+
+| **Name**       	| Description                                                                   	| Default 	| Range 	|
+|----------------	|-------------------------------------------------------------------------------	|:-------:	|:-----:	|
+| **Judge Type**<br>`judge` 	| `1`: <img width=25% height=25% alt="perfect" src="https://github.com/user-attachments/assets/28950e9e-0dac-49d9-81d3-70bdaa2d6f0c" /><br>`2`: <img width=25% height=25% alt="great" src="https://github.com/user-attachments/assets/ccf333a7-795d-43ad-8002-a9d2220e18a6" /><br>`3`: <img width=25% height=25% alt="good" src="https://github.com/user-attachments/assets/9d0a26bb-c8e7-47d0-9a3d-717b4ad0e0fa" /><br>`4`: <img width=25% height=25% alt="bad" src="https://github.com/user-attachments/assets/5b757195-8bd4-4beb-9f77-808000f1d865" /><br>`5`: <img width=25% height=25% alt="miss" src="https://github.com/user-attachments/assets/734ead15-491b-4bdb-9017-f2b30ab32223" /><br>`6`: <img width=25% height=25% alt="auto" src="https://github.com/user-attachments/assets/b9d674cf-1b69-478e-b2be-53691109b12d" /><br>`7 ~ 10`: Custom judgements 	|    1    	| 1 ~ 10 (Integer) 	|
+| **Animation Speed**<br>`judge_speed`                 	| Adjust animation speed               	  |   1.00   |   >= 0 	|
