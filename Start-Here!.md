@@ -50,26 +50,33 @@ Follow the steps below:
    - `coconut-next-sekai-`: Next SEKAI ([coconut.sonolus.com/next-sekai](https://coconut.sonolus.com/next-sekai))
    - `lalo-`: [laoloser](https://www.youtube.com/@laoloserr)'s server ([sonolus.laoloser.com](https://laoloser.com/sonolus))
    - `sync-`: Local Server ([ScoreSync](https://github.com/Piliman22/ScoreSync))
-5. Import specified exo/alias(.object) file by navigating to your `pjsekai-overlay-APPEND\dist\[Chart ID]` directory:
+
+5. Create a new project in AviUtl with **Image size 1920x1080 & Frame rate 60**
+
+| AviUtl                                                                                                                                                                                                                                                                                                                           	| **AviUtl ExEdit2**                                                                      	|
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------	|
+| Right click anywhere in the `Advanced Editing` window > `Create a New Project`<br><br><img width="321" height="265" alt="image" src="https://github.com/user-attachments/assets/7b757370-e575-4ba2-b1f9-752da586d938" /> 	| Go to `File > New Project`<br><br><img width="440" height="204" alt="image" src="https://github.com/user-attachments/assets/253c9b76-6194-4fc4-8649-f711f230fcbc" /> 	|
+
+6. Import specified exo/alias(.object) file by navigating to your `pjsekai-overlay-APPEND\dist\[Chart ID]` directory:
 
 |      	| AviUtl                                                          	                                                                                            | **AviUtl ExEdit2**                                                	|
 |------	|--------------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------------------------------------------------------------- |
 | 16:9 	| - **EN ver:**<br>`main_en_16-9_1920x1080.exo`<br>`v1-skin_en_16-9_1920x1080.exo`<br>- **JP ver:**<br>`main_jp_16-9_1920x1080.exo`<br>`v1-skin_jp_16-9_1920x1080.exo` 	| `main2_16-9_1920x1080.object`<br>`v1-skin2_16-9_1920x1080.object` 	|
 | 4:3  	| - **EN ver:**<br>`main_en_4-3_1440x1080.exo`<br>`v1-skin_en_4-3_1440x1080.exo`<br>- **JP ver:**<br>`main_jp_4-3_1440x1080.exo`<br>`v1-skin_jp_4-3_1440x1080.exo`     	| `main2_4-3_1440x1080.object`<br>`v1-skin2_4-3_1440x1080.object`   	|
 
-6. **Select a video & audio file in the timeline** provided by the exo/alias(.object)
+7. **Select a video & audio file in the timeline** provided by the exo/alias(.object)
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/c1373304-a32e-4a4d-ad73-c5fdb787369b" />
 
-7. Adjust the video & audio positioning as necessary. **Make sure the video frame matches the slot particle with the lane**
+8. Adjust the video & audio positioning as necessary. **Make sure the video frame matches the slot particle with the lane**
 
 <img width=50% height="auto" alt="image" src="https://github.com/user-attachments/assets/78b91894-57c7-424a-af2d-3ee6f2ff8fb8" />
 
-8. Go to `Root@pjsekai-overlay` and **adjust the `Offset`**
+9. Go to `Root@pjsekai-overlay` and **adjust the `Offset`**
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/433a1e1f-a24b-4518-8526-e73192eaf38a" />
 
-9. Once finished, export your video as mp4
+10. Once finished, export your video as mp4
    - **AviUtl:** `File > Export with Plugin > かんたんMP4出力` or `File > Export with Plugin > Adv. x264/x265 Export(GUI) Ex`
    - **AviUtl ExEdit2:** `File > Export > MP4 Exporter (by えすご/Esugo)`
 
