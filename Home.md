@@ -5,8 +5,8 @@ This wiki includes a comprehensive guide for using pjsekai-overlay-APPEND. The f
 - **Requirements**
 - **Video Guide:** A step-by-step guide to recording your charts
 - **Usage Guide:** A step-by-step guide to setting up pjsekai-overlay for AviUtl
-- **Common Problems:** Fixing common issues when encountering them
 - **UI Customization Specifications**
+- **Common Problems:** Fixing common issues when encountering them
 
 > [!CAUTION]
 > **Before using pjsekai-overlay-APPEND:** This tool is primary only for people with **technical know-how and basic knowledge of AviUtl.** \
@@ -23,8 +23,8 @@ This wiki includes a comprehensive guide for using pjsekai-overlay-APPEND. The f
 - **必須事項**
 - **動画の作り方：** 譜面を撮影の手順を段階的に解説
 - **利用方法：** AviUtl向けpjsekai-overlayの設定手順を段階的に解説
-- **よくある問題：** 発生時の解決方法
 - **UIカスタマイズ仕様**
+- **よくある問題：** 発生時の解決方法
 
 > [!CAUTION]
 > **pjsekai-overlay-APPEND使用前に：** このツールは主に、**技術的な知識とAviUtlの基本的な理解がある方**のみを対象としています。\
