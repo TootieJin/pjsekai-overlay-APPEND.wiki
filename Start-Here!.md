@@ -55,7 +55,7 @@ Follow the steps below:
 
 | AviUtl                                                                                                                                                                                                                                                                                                                           	| **AviUtl ExEdit2**                                                                      	|
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------	|
-| Right click anywhere in the `Advanced Editing` window > `Create a New Project`<br><br><img width="321" height="265" alt="image" src="https://github.com/user-attachments/assets/7b757370-e575-4ba2-b1f9-752da586d938" /> 	| Go to `File > New Project`<br><br><img width="440" height="204" alt="image" src="https://github.com/user-attachments/assets/253c9b76-6194-4fc4-8649-f711f230fcbc" /> 	|
+| Right click anywhere in the `Advanced Editing` window > `Create a New Project`<br><br><img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/7b757370-e575-4ba2-b1f9-752da586d938" /> 	| Go to `File > New Project`<br><br><img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/253c9b76-6194-4fc4-8649-f711f230fcbc" /> 	|
 
 6. Import specified exo/alias(.object) file by navigating to your `pjsekai-overlay-APPEND\dist\[Chart ID]` directory:
 
@@ -79,33 +79,6 @@ Follow the steps below:
 10. Once finished, export your video as mp4
    - **AviUtl:** `File > Export with Plugin > かんたんMP4出力` or `File > Export with Plugin > Adv. x264/x265 Export(GUI) Ex`
    - **AviUtl ExEdit2:** `File > Export > MP4 Exporter (by えすご/Esugo)`
-
-# Common Problems
-### Changing system locale
-Change your system locale to `Japanese (Japan)`: `Settings > Time & Language > Language > Administrative language settings > "Administrative" tab > Change system locale...`
-
-<img width=40% height=40% alt="image" src="https://github.com/user-attachments/assets/0b5b680a-56cf-4cdb-8bb9-f10a50d7c07a" />
-
-### The animation slowing down when importing
-Go to `File > New Project` and set frame rate to 60. The change will be reflected in future imports.
-
-<img width="418" height="178" alt="image" src="https://github.com/user-attachments/assets/6bff30c3-fb67-4169-931f-b3df7c7d65f6" />
-
-### The UI doesn't show anything / PED file unable to be opened
-You likely haven't selected a **`data.ped` file.** 
-- **AviUtl:** Locate your `data.ped` in the `pjsekai-overlay-APPEND\dist\[Chart ID]` directory & copy the path to the `Root@pjsekai-overlay-en > Setting > PED File Path`. **(Make sure to replace `\ (¥)` with either `\\ (¥¥)` or `/`).**
-
-<img width=50% height="auto" alt="image" src="https://github.com/user-attachments/assets/d34c198d-c819-4eea-a545-27aca04eba9c" />
-
-- **AviUtl ExEdit2:** Go to `Root@pjsekai-overlay-2`, select `PED File`, then select `data.ped` in the `pjsekai-overlay-APPEND\dist\[Chart ID]` directory
-
-<img width="271" height="94" alt="image" src="https://github.com/user-attachments/assets/a08f3a04-4ac1-41d1-a850-7d08250366d4" />
-
-### The intro doesn't load all objects
-AviUtl for whatever reason stops loading when importing for the first time. If that is the case, **you may have to import it again.**
-
-### Still have questions or encountering problems?
-**[Make a discussion thread.](https://github.com/TootieJin/pjsekai-overlay-APPEND/discussions)**
 
 # UI Customization Specifications
 > [!TIP]
@@ -171,3 +144,36 @@ AviUtl for whatever reason stops loading when importing for the first time. If t
 |----------------	|-------------------------------------------------------------------------------	|:-------:	|:-----:	|
 | **Judge Type**<br>`judge` 	| `1`: <img width=25% height=25% alt="perfect" src="https://github.com/user-attachments/assets/28950e9e-0dac-49d9-81d3-70bdaa2d6f0c" /><br>`2`: <img width=25% height=25% alt="great" src="https://github.com/user-attachments/assets/ccf333a7-795d-43ad-8002-a9d2220e18a6" /><br>`3`: <img width=25% height=25% alt="good" src="https://github.com/user-attachments/assets/9d0a26bb-c8e7-47d0-9a3d-717b4ad0e0fa" /><br>`4`: <img width=25% height=25% alt="bad" src="https://github.com/user-attachments/assets/5b757195-8bd4-4beb-9f77-808000f1d865" /><br>`5`: <img width=25% height=25% alt="miss" src="https://github.com/user-attachments/assets/734ead15-491b-4bdb-9017-f2b30ab32223" /><br>`6`: <img width=25% height=25% alt="auto" src="https://github.com/user-attachments/assets/b9d674cf-1b69-478e-b2be-53691109b12d" /><br>`7 ~ 10`: Custom judgements 	|    1    	| 1 ~ 10 (Integer) 	|
 | **Animation Speed**<br>`judge_speed`                 	| Adjust animation speed               	  |   1.00   |   >= 0 	|
+
+# Common Problems
+### Changing system locale
+Change your system locale to `Japanese (Japan)`: `Settings > Time & Language > Language > Administrative language settings > "Administrative" tab > Change system locale...`
+
+<img width=40% height=40% alt="image" src="https://github.com/user-attachments/assets/0b5b680a-56cf-4cdb-8bb9-f10a50d7c07a" />
+
+### The animation slowing down when importing
+Go to `File > New Project` and set frame rate to 60. The change will be reflected in future imports.
+
+<img width="418" height="178" alt="image" src="https://github.com/user-attachments/assets/6bff30c3-fb67-4169-931f-b3df7c7d65f6" />
+
+### The UI doesn't show anything / PED file unable to be opened
+You likely haven't selected a **`data.ped` file.** 
+- **AviUtl:** Locate your `data.ped` in the `pjsekai-overlay-APPEND\dist\[Chart ID]` directory & copy the path to the `Root@pjsekai-overlay-en > Setting > PED File Path`. **(Make sure to replace `\ (¥)` with either `\\ (¥¥)` or `/`).**
+
+<img width=50% height="auto" alt="image" src="https://github.com/user-attachments/assets/d34c198d-c819-4eea-a545-27aca04eba9c" />
+
+- **AviUtl ExEdit2:** Go to `Root@pjsekai-overlay-2`, select `PED File`, then select `data.ped` in the `pjsekai-overlay-APPEND\dist\[Chart ID]` directory
+
+<img width="271" height="94" alt="image" src="https://github.com/user-attachments/assets/a08f3a04-4ac1-41d1-a850-7d08250366d4" />
+
+### The intro doesn't load all objects
+AviUtl for whatever reason stops loading when importing for the first time. If that is the case, **you may have to import it again.**
+
+### The fonts look off/incorrect
+
+Project Sekai uses the **RodinNTLG DB + EB** font (described in [Requirements](#requirements)). These are paid fonts so we're not allowed to show you how to install it.
+
+<img width=50% height=50% alt="image" src="https://github.com/user-attachments/assets/9c125788-ab05-4fc0-8d2a-6f3e5d9c892a" />
+
+### Still have questions or encountering problems?
+**[Make a discussion thread.](https://github.com/TootieJin/pjsekai-overlay-APPEND/discussions)**
