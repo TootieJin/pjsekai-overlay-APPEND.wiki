@@ -5,6 +5,7 @@
 | [AviUtl](http://spring-fragrance.mints.ne.jp/aviutl/) + [Advanced Editing plug-in](http://spring-fragrance.mints.ne.jp/aviutl/) + [L-SMASH Works](https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/latest) + [easymp4](https://aoytsk.blog.jp/aviutl/easymp4.zip) ([JP Installation Guide](https://aviutl.info/dl-innsuto-ru/))<br>- **JP installer:** [AviUtl JP Installer Script](https://github.com/menndouyukkuri/aviutl-installer-script)<br>- **EN installer:** [AviUtl EN Extra Pack](https://www.videohelp.com/download/AviUtl_setup_1.14.exe)<br><br>*Import all plugins to `aviutl\Plugins` folder* | [AviUtl ExEdit2 **(via installer)**](http://spring-fragrance.mints.ne.jp/aviutl/) + [L-SMASH Works](https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/latest) + [MP4Exporter](https://apps.esugo.net/aviutl2-mp4exporter/)<br>- English language can be selected in `設定 > 言語の設定 > English` (`Settings > Language > English`)<br><br>*Import `AviUtl2\lwinput.aui2` & `MP4Exporter.auo2` plugin to `C:\ProgramData\aviutl2\Plugin` folder* |
 - **Fonts:** RodinNTLG [DB](https://en.fontworks.co.jp/fontsearch/rodinntlgpro-db/) + [EB](https://en.fontworks.co.jp/fontsearch/rodinntlgpro-eb/)
 - Your system locale **must be `Japanese (Japan)`** [(Go here for how to change it)](#changing-system-locale)
+- **Japanese Language Pack** must be installed [(Go here for installation instructions)](https://support.microsoft.com/en-us/windows/language-packs-for-windows-a5094319-a92d-18de-5b53-1cfc697cfca8)
 - Basic knowledge of AviUtl
 
 # Video Guide
@@ -51,7 +52,7 @@ Follow the steps below:
    - `lalo-`: [laoloser](https://www.youtube.com/@laoloserr)'s server ([sonolus.laoloser.com](https://laoloser.com/sonolus))
    - `sync-`: Local Server ([ScoreSync](https://github.com/Piliman22/ScoreSync))
 
-5. Create a new project in AviUtl with **Image size 1920x1080 & Frame rate 60**
+5. Create a new project in AviUtl with **Image size 1920x1080 (or 1440x1080) & Frame rate 60**
 
 | AviUtl                                                                                                                                                                                                                                                                                                                           	| **AviUtl ExEdit2**                                                                      	|
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------	|
@@ -64,9 +65,11 @@ Follow the steps below:
 | 16:9 	| - **EN ver:**<br>`main_en_16-9_1920x1080.exo`<br>`v1-skin_en_16-9_1920x1080.exo`<br>- **JP ver:**<br>`main_jp_16-9_1920x1080.exo`<br>`v1-skin_jp_16-9_1920x1080.exo` 	| `main2_16-9_1920x1080.object`<br>`v1-skin2_16-9_1920x1080.object` 	|
 | 4:3  	| - **EN ver:**<br>`main_en_4-3_1440x1080.exo`<br>`v1-skin_en_4-3_1440x1080.exo`<br>- **JP ver:**<br>`main_jp_4-3_1440x1080.exo`<br>`v1-skin_jp_4-3_1440x1080.exo`     	| `main2_4-3_1440x1080.object`<br>`v1-skin2_4-3_1440x1080.object`   	|
 
-7. **Select a video & audio file in the timeline** provided by the exo/alias(.object)
+7. **Select a video file in the timeline** provided by the exo/alias(.object)
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/c1373304-a32e-4a4d-ad73-c5fdb787369b" />
+| AviUtl                                                                                                                                                                                                                                                                                                                           	| **AviUtl ExEdit2**                                                                      	|
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------	|
+| 1. Double click `Video file[Standard drawing]`<br><br><img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/37dda2f7-364d-4945-889d-51c2fc3b74de" /><br><br>2. Click `Reference file`, then select a video file<br><br><img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/7d88eb76-f682-44c4-a7ee-bcf36ddf2075" /> 	| 1. Click `Video file`<br><br><img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/6d906632-0c1c-444c-8aa6-a0447137dfb8" /><br><br>2. Click `File`, then select a video file<br><br><img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/b790401c-8784-4dc8-9f0b-363164970013" /> 	|
 
 8. Adjust the video & audio positioning as necessary. **Make sure the video frame matches the slot particle with the lane**
 
@@ -93,7 +96,6 @@ Follow the steps below:
 |---------------	|------------------------------------------------------------------------------------------------------------	|:-------:	|:------------------:	|
 | **Offset**<br>`offset`    	| Number of frames to shift events<br>- Increase to shift timing later<br>- Decrease to shift timing earlier 	|  216.00  	| -99999.99 ~ 99999.99 	|
 | **Cache**<br>`cache`     	| When cache is set to 0, any change in the `data.ped` is applied immediately<br>(`0` - OFF, `1` - ON)                               	|    1    	|        0 or 1       	|
-| **Font type**<br>`font_type` 	| Set font type configuration for the watermark & detailed stats text<br>(`0` - Meiryo/Yu Gothic UI, `1` - FOT-RodinNTLG EB)                 	|    0    	|        0 or 1       	|
 | **Text Language**<br>`text_lang` 	| Set text language configuration for the error & detailed stats text<br>(`0` - 日本語, `1` - English)                 	|    0    	|        0 or 1       	|
 | **Watermark**<br>`watermark` 	| Enable watermark text at the bottom-left corner                                                            	|   1 (ON)  	|          0 or 1         	|
 | **Detailed Stats**<br>`detail_stat` 	| <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/9e916e51-d888-497e-b649-b6e9b4a3b760" /><br>View detailed statistics (useful for measuring & analysing). _This text will not be shown when exporting_                 	|    0 (OFF)    	|        0 or 1       	|
@@ -119,8 +121,11 @@ Follow the steps below:
 | **Animated Scoring**<br>`anim_score` 	| Increase incrementally rather than all at once 	|  0 (OFF)  	|    0 or 1   	|
 | **WDS animation**<br>`wds_anim` 	| Toggle World Dai Star's added score animation 	|  0 (OFF)  	|    0 or 1   	|
 
+> [!NOTE]
+> **About skill events: https://sekai-guide.tootiejin.com/charting-guide/adding-skill-and-fever-events**
+
 > [!TIP]
-> Adding skill events in the chart from server are not yet supported, but **you can add skill events to use the AUTO Skill Effect.** Go to your `data.ped` file and for each skill event you want to add, add the line `s|[timeframe (seconds)]`. You can add this as many as you want.
+> **You can add skill events to use the AUTO Skill Effect.** Go to your `data.ped` file and for each skill event you want to add, add the line `s|[timeframe (seconds)]`. You can add this as many as you want.
 > - **Example:**
 > 
 > <img width=50% height=50% alt="image" src="https://github.com/user-attachments/assets/44bb1ec6-5d42-467c-af1b-53b583d8ad44" />
@@ -136,6 +141,7 @@ Follow the steps below:
 | **Show the last X digit(s)**<br>`last_digit`        	| `4`: 12345 -> /2345<br>`2`: 12345 -> ///45 |    4   	|   >= 0 (Integer)   	|
 | **Animation Speed**<br>`combo_speed`   | Adjust animation speed                  |   1.00     |    >= 0 	   |
 | **n00 Combo Burst**<br>`combo_burst`        	| Toggle World Dai Star's combo burst effect |    0 (OFF)   	|   0 or 1   	|
+| **Achievement Rate**<br>`achievement_rate`        	| <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/1e1cc392-fc5d-4c7d-b954-a6eba95d8839" /><br>Toggle Achievement Rate displayed on top of the combo counter **(Set to `0` or leave it blank to turn it OFF)** <br><br>**Extra features:**<br>`100.0000+`: Increase incrementally (like Animated Scoring) up to 100.0000%<br>`100.0000-`: Start at 100.0000%, then decrease for non-perfect judgements |    100.0000   	|   Valid floating number   	|
 
 ### Judgement@pjsekai-overlay-en
 <img width="125" height="125" alt="SkillUP" src="https://github.com/user-attachments/assets/e29f426d-71ae-4de5-912a-a5c7375f538d" />
@@ -150,6 +156,9 @@ Follow the steps below:
 Change your system locale to `Japanese (Japan)`: `Settings > Time & Language > Language > Administrative language settings > "Administrative" tab > Change system locale...`
 
 <img width=40% height=40% alt="image" src="https://github.com/user-attachments/assets/0b5b680a-56cf-4cdb-8bb9-f10a50d7c07a" />
+
+### Installing a language pack
+- [Go here for installation instructions.](https://support.microsoft.com/en-us/windows/language-packs-for-windows-a5094319-a92d-18de-5b53-1cfc697cfca8)
 
 ### The animation slowing down when importing
 Go to `File > New Project` and set frame rate to 60. The change will be reflected in future imports.
